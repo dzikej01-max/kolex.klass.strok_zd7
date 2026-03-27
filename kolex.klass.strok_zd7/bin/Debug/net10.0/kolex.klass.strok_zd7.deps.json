@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "kolex.klass.strok_zd7/1.0.0": {
+        "runtime": {
+          "kolex.klass.strok_zd7.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "kolex.klass.strok_zd7/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

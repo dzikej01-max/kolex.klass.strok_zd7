@@ -1,0 +1,14 @@
+C:\Users\эмма\Desktop\задница\kolex.klass.strok_zd7\kolex.klass.strok_zd7\bin\Debug\net10.0\kolex.klass.strok_zd7.exe
+C:\Users\эмма\Desktop\задница\kolex.klass.strok_zd7\kolex.klass.strok_zd7\bin\Debug\net10.0\kolex.klass.strok_zd7.deps.json
+C:\Users\эмма\Desktop\задница\kolex.klass.strok_zd7\kolex.klass.strok_zd7\bin\Debug\net10.0\kolex.klass.strok_zd7.runtimeconfig.json
+C:\Users\эмма\Desktop\задница\kolex.klass.strok_zd7\kolex.klass.strok_zd7\bin\Debug\net10.0\kolex.klass.strok_zd7.dll
+C:\Users\эмма\Desktop\задница\kolex.klass.strok_zd7\kolex.klass.strok_zd7\bin\Debug\net10.0\kolex.klass.strok_zd7.pdb
+C:\Users\эмма\Desktop\задница\kolex.klass.strok_zd7\kolex.klass.strok_zd7\obj\Debug\net10.0\kolex.klass.strok_zd7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\эмма\Desktop\задница\kolex.klass.strok_zd7\kolex.klass.strok_zd7\obj\Debug\net10.0\kolex.klass.strok_zd7.AssemblyInfoInputs.cache
+C:\Users\эмма\Desktop\задница\kolex.klass.strok_zd7\kolex.klass.strok_zd7\obj\Debug\net10.0\kolex.klass.strok_zd7.AssemblyInfo.cs
+C:\Users\эмма\Desktop\задница\kolex.klass.strok_zd7\kolex.klass.strok_zd7\obj\Debug\net10.0\kolex.klass.strok_zd7.csproj.CoreCompileInputs.cache
+C:\Users\эмма\Desktop\задница\kolex.klass.strok_zd7\kolex.klass.strok_zd7\obj\Debug\net10.0\kolex.klass.strok_zd7.dll
+C:\Users\эмма\Desktop\задница\kolex.klass.strok_zd7\kolex.klass.strok_zd7\obj\Debug\net10.0\refint\kolex.klass.strok_zd7.dll
+C:\Users\эмма\Desktop\задница\kolex.klass.strok_zd7\kolex.klass.strok_zd7\obj\Debug\net10.0\kolex.klass.strok_zd7.pdb
+C:\Users\эмма\Desktop\задница\kolex.klass.strok_zd7\kolex.klass.strok_zd7\obj\Debug\net10.0\kolex.klass.strok_zd7.genruntimeconfig.cache
+C:\Users\эмма\Desktop\задница\kolex.klass.strok_zd7\kolex.klass.strok_zd7\obj\Debug\net10.0\ref\kolex.klass.strok_zd7.dll
